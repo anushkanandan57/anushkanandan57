@@ -17,7 +17,7 @@ Software Engineer • Full Stack Developer • Intern @ NS Apps Innovations
 
 # ⚡ About Me
 
-🎓 2nd Year **Computer Science Student @ BIT Mesra**
+🎓 3rd Year **Computer Science Student @ BIT Mesra**
 
 💼 **React Developer Intern — NS Apps**
 
