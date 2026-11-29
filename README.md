@@ -25,9 +25,7 @@ Software Engineer • Full Stack Developer • Intern @ NS Apps Innovations
 
 🧠 Solving problems on **LeetCode • Codeforces • CodeChef • GeeksforGeeks**
 
-👨‍💼Member — Ignite Club
 
-👨‍💼 Member — Divya Club 
 
 ---
 
